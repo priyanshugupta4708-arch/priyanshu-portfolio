@@ -1,14 +1,24 @@
 # Priyanshu Gupta — Portfolio
 
-A responsive, static portfolio website built with HTML, CSS and JavaScript.
+Responsive personal portfolio built with HTML, CSS and vanilla JavaScript. The existing visual direction has been retained and refined; Sahayak is presented as the flagship project.
 
-## Run locally
-Open `index.html` in your browser.
+## Preview locally
+Open `index.html` in a browser.
 
-## Before publishing
-1. Replace `YOUR_EMAIL@example.com` in `index.html` with your real email.
-2. Replace the LinkedIn placeholder URL with your LinkedIn profile URL.
-3. Review project descriptions and skills so they accurately reflect your current work.
+## Featured project
+- **Sahayak** — AI-driven government scheme discovery and matching platform.
+- Live: https://sahayak-44in8xvn1-priyanshugupta4708-2848.vercel.app/
+- GitHub: https://github.com/priyanshugupta4708-arch/SAHAYAK
 
-## Deploy
-Import this folder/repository into Vercel. No build command is required; use the project root as the output directory.
+## Deploy updates
+Replace the existing `index.html`, `style.css`, `script.js`, and `README.md` in the portfolio GitHub repository, then commit the changes. If the repository is connected to Vercel, the existing deployment should rebuild automatically.
+
+## Personal details included
+- B.Tech Computer Science, JECRC (2025–2029)
+- Email: priyanshugupta1822@gmail.com
+- GitHub: https://github.com/priyanshugupta4708-arch
+- LinkedIn: https://www.linkedin.com/in/priyanshuguptajecrc/
+
+The portrait remains a placeholder until a profile photo is supplied. The phone number and street address are omitted from the public portfolio.
+
+Review project names, descriptions, repository links, and current status before using this as a formal job application portfolio. Descriptions are intentionally conservative and should only be expanded where the implementation supports the claim.
