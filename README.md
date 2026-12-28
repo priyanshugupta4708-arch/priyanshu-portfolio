@@ -2,6 +2,8 @@
 
 Responsive personal portfolio built with HTML, CSS and vanilla JavaScript. The existing visual direction has been retained and refined; Sahayak is presented as the flagship project.
 
+**Live portfolio:** https://priyanshu-portfolio-azure.vercel.app/
+
 ## Preview locally
 Open `index.html` in a browser.
 
